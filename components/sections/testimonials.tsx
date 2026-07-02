@@ -1,0 +1,5 @@
+﻿import { SectionHeading } from '@/components/ui/section-heading';
+const testimonials = [{ quote: 'Shreejal made our marketing workflow easier to understand and easier to execute.', name: 'Founder', role: 'Service Business' }, { quote: 'The strategy was clear, practical, and focused on the numbers that mattered.', name: 'Marketing Lead', role: 'Growing Brand' }, { quote: 'We finally had a system for follow-up, reporting, and campaign improvement.', name: 'Consultant', role: 'B2B Services' }];
+export function Testimonials() { return <section className="py-12 sm:py-16 lg:py-20"><div className="container"><SectionHeading align="center" eyebrow="Testimonials" title="Trusted for clarity, systems, and thoughtful execution." /><div className="mt-9 grid gap-5 md:grid-cols-3">{testimonials.map((item) => <figure key={item.name + item.role} className="rounded-2xl border border-line bg-white p-7 shadow-sm"><blockquote className="text-base leading-8 text-muted">{item.quote}</blockquote><figcaption className="mt-6 text-sm"><strong className="block text-ink">{item.name}</strong><span className="text-muted">{item.role}</span></figcaption></figure>)}</div></div></section>; }
+
+

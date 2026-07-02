@@ -1,0 +1,5 @@
+﻿import { SectionHeading } from '@/components/ui/section-heading';
+const faqs = [{ q: 'What kind of businesses do you work with?', a: 'I work with service businesses, consultants, local brands, creators, and teams that want clearer marketing systems.' }, { q: 'Can you help if we are new to AI?', a: 'Yes. The process starts with practical use cases and simple workflows before advanced automation.' }, { q: 'Do you offer one-time consulting?', a: 'Yes. Projects can be scoped as audits, strategy sessions, implementation work, or ongoing optimization.' }];
+export function FaqSection() { return <section className="py-12 sm:py-16 lg:py-20"><div className="container grid gap-10 lg:grid-cols-[0.9fr_1.1fr]"><SectionHeading eyebrow="FAQ" title="Straight answers before we start." /><div className="grid gap-4">{faqs.map((item) => <details key={item.q} className="group rounded-2xl border border-line bg-white p-6"><summary className="cursor-pointer list-none font-heading text-lg font-semibold">{item.q}</summary><p className="mt-4 text-sm leading-7 text-muted">{item.a}</p></details>)}</div></div></section>; }
+
+

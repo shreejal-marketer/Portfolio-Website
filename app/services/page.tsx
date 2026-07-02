@@ -1,0 +1,8 @@
+import type { Metadata } from 'next';
+import Link from 'next/link';
+import { ArrowUpRight, Sparkles } from 'lucide-react';
+import { Badge } from '@/components/ui/badge';
+import { services } from '@/content/services';
+import { siteConfig } from '@/lib/site';
+export const metadata: Metadata = { title: 'Services', description: 'AI marketing strategy, automation, paid ads, SEO, analytics, content, and lead generation services from Digital Shreejal.', alternates: { canonical: siteConfig.url + '/services' } };
+export default function ServicesPage() { return <><section className="mesh-bg py-24"><div className="container max-w-4xl"><Badge>Services</Badge><h1 className="mt-6 font-heading text-5xl font-semibold tracking-tight">Marketing services for smarter growth.</h1><p className="mt-6 text-lg leading-8 text-muted">Explore focused consulting and implementation services built for AI-powered marketing, automation, advertising, and analytics.</p></div></section><section className="py-20"><div className="container grid gap-5 md:grid-cols-2 lg:grid-cols-3">{services.map((service) => <Link key={service.slug} href={'/services/' + service.slug} className="group rounded-2xl border border-line bg-white p-6 shadow-sm transition hover:-translate-y-1 hover:shadow-premium"><div className="flex items-start justify-between"><span className="grid h-11 w-11 place-items-center rounded-xl bg-brand/10 text-brand"><Sparkles size={20} /></span><ArrowUpRight size={18} className="text-muted/70 group-hover:text-brand" /></div><h2 className="mt-6 font-heading text-xl font-semibold">{service.title}</h2><p className="mt-3 text-sm leading-7 text-muted">{service.summary}</p></Link>)}</div></section></>; }
