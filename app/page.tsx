@@ -10,5 +10,9 @@ import { Testimonials } from '@/components/sections/testimonials';
 import { TrustedBy } from '@/components/sections/trusted-by';
 import { WhyWorkWithMe } from '@/components/sections/why-work-with-me';
 import { siteConfig } from '@/lib/site';
-export const metadata: Metadata = { title: 'AI Marketing Expert & Consultant', description: 'Digital Shreejal helps businesses grow with AI marketing strategy, automation, paid advertising, and measurable growth systems.', alternates: { canonical: siteConfig.url } };
+export const metadata: Metadata = {
+  title: { absolute: 'Best Digital Marketing in Nepal | Mystartdigital AI' },
+  description: 'Mystartdigital helps small and medium business owners across Nepal grow with AI-integrated digital marketing, smarter campaigns, and practical strategies.',
+  alternates: { canonical: siteConfig.url }
+};
 export default function HomePage() { return <><Hero /><TrustedBy /><ServicesPreview /><AboutPreview /><WhyWorkWithMe /><ProcessSection /><Testimonials /><BlogPreview /><FaqSection /><CtaBanner /></>; }
