@@ -2,7 +2,7 @@ export const siteConfig = {
   name: 'Digital Shreejal',
   person: 'Shreejal Maharjan',
   role: 'AI Marketing Expert & Consultant',
-  url: 'https://shreejalmaharjan1.com.np',
+  url: 'https://www.shreejalmaharjan1.com.np',
   email: 'shreejalm51@gmail.com',
   phone: '9761831975',
   location: 'Ombahal, Kathmandu, Nepal',
