@@ -18,4 +18,6 @@ a { color: inherit; text-decoration: none; }
 .glass-panel { border: 1px solid rgba(229, 231, 235, 0.9); background: rgba(255, 255, 255, 0.82); box-shadow: 0 24px 80px rgba(37, 99, 235, 0.10); backdrop-filter: blur(18px); }
 .grid-pattern { background-image: linear-gradient(rgba(17, 24, 39, 0.045) 1px, transparent 1px), linear-gradient(90deg, rgba(17, 24, 39, 0.045) 1px, transparent 1px); background-size: 42px 42px; }
 .text-balance { text-wrap: balance; }
+.fade-in { animation: fade-in 0.55s ease-out both; }
+@keyframes fade-in { from { opacity: 0; transform: translateY(24px); } to { opacity: 1; transform: translateY(0); } }
 @media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; scroll-behavior: auto !important; transition-duration: 0.01ms !important; } }

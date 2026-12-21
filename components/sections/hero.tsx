@@ -10,7 +10,7 @@ export function Hero() {
     <section className="mesh-bg premium-grid relative overflow-hidden border-b border-line">
       <div className="absolute left-1/2 top-20 h-72 w-72 -translate-x-1/2 rounded-full bg-secondary/10 blur-3xl" aria-hidden />
       <div className="absolute right-0 top-36 h-96 w-96 rounded-full bg-accent/10 blur-3xl" aria-hidden />
-      <div className="container grid items-center gap-8 py-10 sm:py-12 lg:grid-cols-[minmax(500px,1fr)_minmax(520px,1.1fr)] lg:gap-10 lg:py-14 xl:gap-12">
+      <div className="container grid items-center gap-8 py-10 sm:py-12 lg:grid-cols-[minmax(0,1fr)_minmax(0,1.1fr)] lg:gap-10 lg:py-14 xl:gap-12">
         <FadeIn className="mx-auto max-w-3xl text-center lg:mx-0 lg:max-w-none lg:text-left">
           <Badge>AI Marketing Expert & Consultant</Badge>
           <h1 className="mt-5 max-w-5xl font-heading text-4xl font-semibold tracking-tight text-ink sm:text-5xl lg:text-6xl xl:text-7xl">
@@ -47,6 +47,7 @@ export function Hero() {
                 alt="Shreejal Maharjan, AI Marketing Expert and Consultant"
                 width={980}
                 height={1260}
+                sizes="(max-width: 640px) 90vw, (max-width: 1024px) 60vw, 520px"
                 priority
                 className="relative z-10 mx-auto max-h-[500px] w-auto object-contain drop-shadow-[0_28px_48px_rgba(17,24,39,0.24)] sm:max-h-[580px] lg:max-h-[640px]"
               />
