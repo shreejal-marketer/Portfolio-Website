@@ -1,6 +1,7 @@
 import type { Metadata } from 'next';
 import Script from 'next/script';
 import './globals.css';
+import { GoogleAnalytics } from '@/components/analytics/google-analytics';
 import { Footer } from '@/components/layout/footer';
 import { Header } from '@/components/layout/header';
 import { BackToTop } from '@/components/ui/back-to-top';
@@ -23,6 +24,7 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
     <html lang="en">
       <body className="font-sans antialiased">
         <Script id="site-structured-data" type="application/ld+json">{JSON.stringify([organizationSchema, personSchema, websiteSchema])}</Script>
+        <GoogleAnalytics />
         <ScrollProgress />
         <Header />
         <main>{children}</main>
