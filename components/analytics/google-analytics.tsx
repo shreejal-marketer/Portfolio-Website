@@ -2,19 +2,20 @@
 
 import Script from 'next/script';
 import { usePathname } from 'next/navigation';
-import { useEffect } from 'react';
+import { useEffect, useRef } from 'react';
 
 const measurementId = 'G-P02LT5NPFR';
-const tagManagerId = 'GTM-TSHB456P';
+// GTM-TSHB456P is intentionally not loaded: its published tags are not known,
+// and loading it alongside direct GA4 may send duplicate pageviews.
 
 export function GoogleAnalytics() {
   const pathname = usePathname();
+  const initialPath = useRef(pathname);
 
   useEffect(() => {
+    if (pathname === initialPath.current) return;
     if (typeof window.gtag !== 'function') return;
-    window.gtag('config', measurementId, {
-      page_path: pathname + window.location.search
-    });
+    window.gtag('event', 'page_view', { page_path: pathname + window.location.search });
   }, [pathname]);
 
   return (
@@ -25,10 +26,12 @@ export function GoogleAnalytics() {
           function gtag(){dataLayer.push(arguments);}
           window.gtag = gtag;
           gtag('js', new Date());
+          if (navigator.globalPrivacyControl || navigator.doNotTrack === '1') {
+            gtag('consent', 'default', { analytics_storage: 'denied' });
+          }
           gtag('config', '${measurementId}', { send_page_view: false });
           gtag('event', 'page_view', { page_path: window.location.pathname + window.location.search });`}
       </Script>
-      <Script id="google-tag-manager" src={`https://www.googletagmanager.com/gtm.js?id=${tagManagerId}`} strategy="afterInteractive" />
     </>
   );
 }
