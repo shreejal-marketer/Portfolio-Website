@@ -145,7 +145,7 @@ An effective landing page should have:
 - Simple contact or checkout forms
 - A visible call to action
 
-Your landing page should also match the message and offer presented in your advertisement. For a closer look at this connection, read our guide to [paid ads and landing page alignment](/blog/paid-ads-and-landing-page-alignment).
+Your landing page should also match the message and offer presented in your advertisement. Our [landing page optimization service](/services/landing-page-optimization) focuses on making that connection clearer.
 
 ### Step 6: Set Up Conversion Tracking
 
