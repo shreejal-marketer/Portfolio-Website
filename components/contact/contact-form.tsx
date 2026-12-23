@@ -59,6 +59,7 @@ export function ContactForm() {
 
     setSubmitState('success');
     reset();
+    window.location.assign('https://consultation.shreejalmaharjan1.com.np/thank-you');
   };
 
   const input = 'focus-ring mt-2 w-full rounded-xl border border-line bg-white px-4 py-3 text-sm';
